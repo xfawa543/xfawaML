@@ -1,3 +1,9 @@
+
+**
+Welcome! This was the predecessor of xfawaPL and is currently out of maintenance
+
+**
+
 # xfawaML Programming Language
 
 xfawaML is a multi-language programming language that allows embedding and mixing code from different programming languages in a single source file.
